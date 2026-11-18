@@ -1,0 +1,15 @@
+[KFExtGravity.GravityWaves]
+Selection=Wave
+FixedPreset=Standard
+PresetPool=Standard,Moon,Flight
+bNormalTrader=True
+VolumeTags=
+StandardGravity=100
+bStandardFlight=False
+MoonGravity=32
+bMoonFlight=False
+FlightGravity=100
+bFlightFlight=True
+FlightExit=Protect
+LandingWarning=3
+bAnnounce=True

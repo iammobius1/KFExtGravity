@@ -1,0 +1,1 @@
+Mutator=(ClassName=KFExtGravity.GravityWaves,GroupName=Gravity,IconMaterialName=MutatorArt.nosym,FriendlyName=KFExtGravity.GravityWaves.FriendlyName,Description=KFExtGravity.GravityWaves.Description,FallbackName="Gravity and flight",FallbackDesc="Choose gravity and player flight per match or wave.")

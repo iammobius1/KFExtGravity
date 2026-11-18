@@ -1,0 +1,20 @@
+# Generated packages, local settings and proprietary game/SDK files
+/build/
+/dist/
+/private/
+/vendor/
+/backups/
+*.u
+*.rom
+*.dll
+*.exe
+*.so
+*.ini
+*.log
+*.zip
+*.tar*
+*.pyc
+__pycache__/
+.env*
+# Source-controlled configuration examples remain included.
+!*.ini.example
